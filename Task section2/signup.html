@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة الحي | اشترك معنا</title>
+</head>
+<body dir="rtl">
+<header>
+    <img src="img/logo (1).svg" width="100">
+    <section>
+        <h1>اشترك معنا</h1>
+        <p>املأ البيانات دي وهنجهّز لك كارت العضوية خلال يومين.
+            <ul>
+                <li><a href="index.html" target="_blank">الرئيسة</a></li>
+                <li><a href="index.html#books" target="_blank">الكتب</a></li>
+                <li><a href="index.html#does" target="_blank">الفعاليات</a></li>
+                <li><a href="signup.html">اشترك معانا</a></li>
+            </ul>
+        </p>
+</header>
+    <h2>استمارة الاشتراك</h2>
+    <form method="post">
+        <h3>بياناتك</h3>
+        <p>
+            <label for="name">الاسم بالكامل:</label>
+            <input type="text" placeholder="مثال:احمد محمد" name="name" required>
+        </p>
+        <p>
+            <label for="email">الإيميل:</label>
+            <input type="email" placeholder="name@gmail.com" name="email" required>
+        </p>
+        <p>
+            <label for="phone">رقم الموبايل:</label>
+            <input type="text" placeholder="01*********" name="phone" required>
+        </p>
+        <p>
+            <label for="birthday">تاريخ الميلاد:</label>
+            <input type="date" name="birthday" required>
+        </p>
+        <h3>نوع الاشتراك</h3>
+        <p>
+            <input type="radio" required name="sign">
+            <label>شهري</label>
+            <input type="radio" required name="sign">
+            <label>سنوي</label>
+        </p>
+        <h3>اهتماماتك</h3>
+        <p>
+            <input type="checkbox" required name="Categories">
+            <label>روايات</label>
+            <input type="checkbox" required name="Categories">
+            <label>علوم</label>
+            <input type="checkbox" required name="Categories">
+            <label>تاريخ</label>
+            <input type="checkbox" required name="Categories">
+            <label>كتب أطفال</label>
+        </p>
+        <p>
+            <label>الفرع الأقرب ليك:</label>
+            <select>
+                <option selected disabled hidden>اختر الفرع</option>
+                <option>الحي الاول</option>
+                <option>الحي التاني</option>
+                <option>الحي التالت</option>
+            </select>
+        </p>
+        <p>
+            <label>ملاحظات:</label>
+            <textarea placeholder="لو عندك كتاب معين اكتبه هنا" cols="40" rows="4"></textarea>
+        </p>
+        <p>
+            <button type="submit">اشترك معانا</button>
+            <button type="reset">مسح البيانات</button>
+        </p>
+    </form>
+    <footer>
+        <a href="index.html">ارجع للصفحة الرئيسية</a>
+        <p>© 2026 مكتبة الحي. كل الحقوق محفوظة.</p>
+    </footer>
+</body>
+</html>
+
